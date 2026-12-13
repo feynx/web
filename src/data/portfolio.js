@@ -15,9 +15,9 @@ export const profile = {
     "I help teams build reliable, scalable, and automated systems by combining development and operations through modern DevOps practices.",
   about:
     "I am an IT professional with over 5 years of experience in system maintenance, network administration, and technical support. I am skilled in Windows, Linux, Cisco networking, Docker, Git/GitHub, and AWS Cloud. Currently, I am advancing my DevOps journey by strengthening cloud and automation skills, including hands-on experience with AWS, Docker, Git/GitHub, and Terraform.",
-  heroImage: "/assets/profile1.jpg",
-  aboutImage: "/assets/profile2.jpg",
-  cv: "/assets/phoenix_cv.pdf",
+  heroImage: "assets/profile1.jpg",
+  aboutImage: "assets/profile2.jpg",
+  cv: "assets/phoenix_cv.pdf",
   formspreeId: "mrelopqd", // https://formspree.io/f/mrelopqd
   // from CV — shown in the Contact section
   email: "htetwaiaung5797@gmail.com",

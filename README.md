@@ -2,7 +2,7 @@
 
 Portfolio website for **Htet Wai Aung** — Junior DevOps Engineer.
 
-🌐 Live: https://feynx.cloud
+🌐 Live: https://feynx.github.io/web_portfolio
 
 ## Tech
 
@@ -22,4 +22,4 @@ npm run preview # preview the production build
 
 Pushing to `master` triggers the GitHub Actions workflow in
 `.github/workflows/deploy.yml`, which builds the site and deploys it to
-GitHub Pages (custom domain `feynx.cloud`, see `public/CNAME`).
+GitHub Pages.

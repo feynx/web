@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+/* Phoenix palette — from "Phoenix Portfolio — UI နမူနာ.html"
+   Edit a hex here and the whole site recolors. */
+@theme {
+  --color-ink: #1b0710;
+  --color-card: #2e101d;
+  --color-line: #5a2638;
+  --color-ember: #ff6a2b;
+  --color-peach: #ff8a54;
+  --color-rose: #e0607e;
+  --color-magenta: #c060a8;
+  --color-cream: #fff4f0;
+  --color-blush: #f3dcdc;
+  --color-muted: #dfbfc4;
+  --font-display: "JetBrains Mono", ui-monospace, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-body: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; }
+body { background: #1b0710; color: #fff4f0; font-family: var(--font-body); }
+button, input, textarea, select { font-family: inherit; }
+::selection { background: #ff6a2b; color: #1b0710; }
+
+/* --- Step 4 motion: skill-bar shine sweep --- */
+@keyframes phoenix-shine {
+  0% { transform: translateX(-140%) skewX(-20deg); }
+  100% { transform: translateX(320%) skewX(-20deg); }
+}
+.shine-bar { position: relative; overflow: hidden; }
+.shine-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 35%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent);
+  animation: phoenix-shine 2.2s ease-in-out infinite;
+}
+@keyframes phoenix-pulse-glow {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.08); }
+}
+.pulse-glow { animation: phoenix-pulse-glow 2.6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .shine-bar::after, .pulse-glow { animation: none; }
+  html { scroll-behavior: auto; }
+}

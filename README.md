@@ -2,7 +2,7 @@
 
 Portfolio website for **Htet Wai Aung** — Junior DevOps Engineer.
 
-🌐 Live: https://feynx.github.io/web_portfolio
+🌐 Live: https://feynx.github.io/web/
 
 ## Tech
 
